@@ -1,0 +1,6 @@
+<Project>
+<!-- In your .csproj or Directory.Build.props -->
+<PropertyGroup>
+  <FluentAssertionsSkill>false</FluentAssertionsSkill>
+</PropertyGroup>
+</Project>
